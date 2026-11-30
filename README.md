@@ -5,8 +5,8 @@ bot is running on HackClub Nest!
 
 
 commands:
-/roll => Rolls a six-sided dice (1-6)
-/meow => sends "meow :3" message
+- /roll => Rolls a six-sided dice (1-6)
+- /meow => sends "meow :3" message
 
 THIS IS AN EARLY VERSION. RIGHT NOW IT ONLY RUNS ON SERVER, SOON ON DM`S!!
 
